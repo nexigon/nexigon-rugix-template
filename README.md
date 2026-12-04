@@ -2,6 +2,12 @@
 
 This repository provides a template for integrating [Nexigon](https://nexigon.dev) into a Rugix project for **seamless over-the-air (OTA) system updates and secure remote access** to your devices.
 
+Use this template to add Nexigon to an operating system that you build
+yourself. To start from a ready-made operating system with Nexigon Agent, Docker,
+and all agent integrations set up, use [Nexigon OS](https://docs.nexigon.dev/os/)
+instead. Its images run unchanged on common hardware, and its templates build
+custom images, including variants with Secure Boot.
+
 ## Setup
 
 Install [mise](https://mise.jdx.dev/), a container runtime supported by
